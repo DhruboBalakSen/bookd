@@ -4,9 +4,9 @@ Smart bookmark manager built with Next.js App Router, Supabase, Tailwind CSS, an
 
 ## Submission Links
 
-- Live app: `ADD_YOUR_VERCEL_URL_HERE`
-- GitHub repo: `ADD_YOUR_PUBLIC_GITHUB_REPO_HERE`
-- Loom walkthrough: `ADD_YOUR_LOOM_URL_HERE`
+- Live app: [https://bookd.dhrubo.dev](https://bookd.dhrubo.dev/)
+- GitHub repo: [https://github.com/DhruboBalakSen/bookd](https://github.com/DhruboBalakSen/bookd)
+- Loom walkthrough: [🔗Link](https://www.loom.com/share/c6c3ecfec6f748369f26482fbd0aca23)
 
 ## Stack
 
